@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.csv
+*.xlsx
+*.pbix
+*.zip
+*.log
+24CRD05066_ChinmayaPanigrahi_UPITransactionAnalysis/
